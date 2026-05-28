@@ -1,3 +1,7 @@
+# 已测试
+- oppo健康fit文件导入到IGPSPORT
+
+
 # OppoFitFix
 
 > OPPO 健康 FIT 修复工具 — 让骑行/运动记录顺利导入 iGPSport、Garmin Connect
