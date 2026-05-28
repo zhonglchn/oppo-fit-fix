@@ -21,7 +21,7 @@
 
 | 项目 | 说明 |
 |------|------|
-| 电脑 | macOS / Windows / Linux 均可（你当前是 Mac） |
+| 电脑 | macOS / Windows / Linux 均可 |
 | Python | **3.10 或以上**（推荐 3.11、3.12、3.13） |
 | 源文件 | OPPO 健康导出的 `.fit` 文件 |
 
